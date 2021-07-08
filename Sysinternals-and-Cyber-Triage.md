@@ -1,0 +1,1 @@
+* use autoruns -> highjacks to see if any image has been hijacked
