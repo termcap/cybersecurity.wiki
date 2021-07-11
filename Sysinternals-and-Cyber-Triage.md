@@ -6,4 +6,4 @@
 
 * So when a program crashes or malfunctions, its actually one of the threads that is problem that must be isolated.
 
-* use winmd5free and strings to create (indicators of compromise)IOCs like hash of the file, size of the file and specific strings from the output of strings.
+* use winmd5free and strings to create (indicators of compromise)IOCs like hash of the file, size of the file and specific strings from the output of strings, then search for these IOCs like the hash of file on alienvault etc
