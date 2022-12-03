@@ -1,0 +1,1 @@
+[Hunting Cobolt Strike](https://michaelkoczwara.medium.com/cobalt-strike-hunting-aefe1c5d1ec5)
