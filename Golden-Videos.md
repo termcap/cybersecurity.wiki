@@ -1,0 +1,1 @@
+[SANS - Hunting Cobalt Strike](https://www.youtube.com/watch?v=borfuQGrB8g)
