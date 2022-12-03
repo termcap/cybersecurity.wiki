@@ -2,7 +2,7 @@
 * Search where current .nse scripts are located via the following command   
 ```locate *.nse```
 * Add your nse script there and call it via the command    
-```nmap --script=your_script.nse 1.1.1.1```
+```nmap --script=your_script 1.1.1[.]1```
 * Example: To scan an IP for cobalt strike C2. Taken from [here](https://michaelkoczwara.medium.com/cobalt-strike-hunting-aefe1c5d1ec5)
 ```
 [kali@kali]$ #Download the NSE script 
