@@ -1,5 +1,7 @@
 https://feodotracker.abuse.ch
 
+https://abuse.ch
+
 https://sslbl.abuse.ch
 
 https://urlhaus.abuse.ch
